@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/koda-chronicles/static/css/main.e6c13ad2.css",
+    "main.js": "/koda-chronicles/static/js/main.b34757f0.js",
+    "static/js/453.ac30607b.chunk.js": "/koda-chronicles/static/js/453.ac30607b.chunk.js",
+    "index.html": "/koda-chronicles/index.html",
+    "main.e6c13ad2.css.map": "/koda-chronicles/static/css/main.e6c13ad2.css.map",
+    "main.b34757f0.js.map": "/koda-chronicles/static/js/main.b34757f0.js.map",
+    "453.ac30607b.chunk.js.map": "/koda-chronicles/static/js/453.ac30607b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.b34757f0.js"
+  ]
+}
